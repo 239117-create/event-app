@@ -1,0 +1,56 @@
+[33m48f85c0[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature-docs[m[33m, [m[1;31morigin/feature-docs[m[33m)[m HEAD@{0}: reset: moving to 48f85c0
+[33me65025a[m HEAD@{1}: checkout: moving from main to feature-docs
+[33mced7b02[m[33m ([m[1;32mmain[m[33m)[m HEAD@{2}: reset: moving to ced7b02ff25b67421a7a238e866c2bfdd66ec78c
+[33m035f907[m HEAD@{3}: reset: moving to 035f907f1f3e6ee949866bf71e9da5a13eaa5554
+[33mf8f7609[m HEAD@{4}: reset: moving to HEAD~
+[33m48f85c0[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature-docs[m[33m, [m[1;31morigin/feature-docs[m[33m)[m HEAD@{5}: reset: moving to 48f85c0fea851533acd1e427d86b9d1a6dc304ae
+[33maeff2ef[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{6}: checkout: moving from feature-docs to main
+[33me65025a[m HEAD@{7}: commit (merge): Merge branch 'feature-docs' of https://github.com/239117-create/event-app into feature-docs
+[33m916e7d8[m HEAD@{8}: checkout: moving from main to feature-docs
+[33maeff2ef[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{9}: checkout: moving from temp-feature to main
+[33mb869284[m[33m ([m[1;32mtemp-feature[m[33m)[m HEAD@{10}: commit: Add important patch
+[33m916e7d8[m HEAD@{11}: checkout: moving from feature-docs to temp-feature
+[33m916e7d8[m HEAD@{12}: commit: Document alternative revert path
+[33mf8f7609[m HEAD@{13}: reset: moving to HEAD~
+[33m48f85c0[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature-docs[m[33m, [m[1;31morigin/feature-docs[m[33m)[m HEAD@{14}: reset: moving to HEAD~
+[33m035f907[m HEAD@{15}: commit (merge): Merge branch 'feature-docs' of https://github.com/239117-create/event-app into feature-docs
+[33m48f85c0[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature-docs[m[33m, [m[1;31morigin/feature-docs[m[33m)[m HEAD@{16}: commit: Document alternative revert path
+[33mf8f7609[m HEAD@{17}: reset: moving to HEAD~
+[33m11edf89[m HEAD@{18}: reset: moving to HEAD~
+[33mced7b02[m[33m ([m[1;32mmain[m[33m)[m HEAD@{19}: pull --tags origin feature-docs: Fast-forward
+[33m11edf89[m HEAD@{20}: reset: moving to HEAD~
+[33mced7b02[m[33m ([m[1;32mmain[m[33m)[m HEAD@{21}: pull --tags origin feature-docs: Fast-forward
+[33m11edf89[m HEAD@{22}: reset: moving to HEAD~
+[33mced7b02[m[33m ([m[1;32mmain[m[33m)[m HEAD@{23}: commit: Testing undo commit
+[33m11edf89[m HEAD@{24}: commit: Document alternative revert path
+[33mf8f7609[m HEAD@{25}: pull --tags origin feature-docs: Fast-forward
+[33mdb2e9fc[m HEAD@{26}: checkout: moving from main to feature-docs
+[33maeff2ef[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{27}: checkout: moving from feature-style to main
+[33me2bdef0[m[33m ([m[1;31morigin/feature-style[m[33m, [m[1;32mfeature-style[m[33m)[m HEAD@{28}: checkout: moving from feature-docs to feature-style
+[33mdb2e9fc[m HEAD@{29}: checkout: moving from main to feature-docs
+[33maeff2ef[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{30}: reset: moving to HEAD~
+[33m26ad641[m HEAD@{31}: reset: moving to HEAD~
+[33m4a51ca1[m HEAD@{32}: revert: Revert "Add empty paragraph"
+[33m26ad641[m HEAD@{33}: revert: Reapply "Add empty paragraph"
+[33maeff2ef[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{34}: revert: Revert "Add empty paragraph"
+[33m0eb35a7[m HEAD@{35}: commit: Add empty paragraph
+[33mc6d9694[m HEAD@{36}: commit (merge): Resolve merge conflict
+[33m43e6582[m HEAD@{37}: commit: Updating heading in main
+[33mc21e0b7[m HEAD@{38}: commit: Updating index.html
+[33mdf55cd3[m HEAD@{39}: checkout: moving from feature-docs to main
+[33mdb2e9fc[m HEAD@{40}: commit: Add setup documentation
+[33m23b25bf[m HEAD@{41}: checkout: moving from feature-style to feature-docs
+[33me2bdef0[m[33m ([m[1;31morigin/feature-style[m[33m, [m[1;32mfeature-style[m[33m)[m HEAD@{42}: commit: Change heading text
+[33m8a430b1[m HEAD@{43}: checkout: moving from feature-style to feature-style
+[33m8a430b1[m HEAD@{44}: checkout: moving from feature-docs to feature-style
+[33m23b25bf[m HEAD@{45}: checkout: moving from feature-style to feature-docs
+[33m8a430b1[m HEAD@{46}: commit: Add blue CSS style to heading
+[33mdf55cd3[m HEAD@{47}: checkout: moving from feature-docs to feature-style
+[33m23b25bf[m HEAD@{48}: commit: Add initial documentation
+[33mdf55cd3[m HEAD@{49}: checkout: moving from feature-docs to feature-docs
+[33mdf55cd3[m HEAD@{50}: checkout: moving from feature-docs to feature-docs
+[33mdf55cd3[m HEAD@{51}: checkout: moving from feature-style to feature-docs
+[33mdf55cd3[m HEAD@{52}: checkout: moving from feature-docs to feature-style
+[33mdf55cd3[m HEAD@{53}: checkout: moving from feature-style to feature-docs
+[33mdf55cd3[m HEAD@{54}: checkout: moving from main to feature-style
+[33mdf55cd3[m HEAD@{55}: commit (initial): Add initial index.html file
