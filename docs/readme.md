@@ -2,4 +2,5 @@
 Mobile application for organizing events. ## Features
 Create events
 Manage participants
-## Setup Instructions
+## Setup Instruсtions
+GitHub web editing file
